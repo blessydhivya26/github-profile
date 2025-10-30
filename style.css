@@ -1,0 +1,81 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #f5f7fa;
+  color: #03194f;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+}
+
+.container {
+  width: 600px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #a9dfed;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  background: #03194f;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #052b7f;
+}
+
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  border-radius: 50%;
+  width: 120px;
+  margin-bottom: 10px;
+}
+
+.repo-card {
+  background: #f0f8ff;
+  border-left: 5px solid #03194f;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.repo-card h3 {
+  margin: 5px 0;
+}
+
+.repo-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+.repos {
+  margin-top: 20px;
+}
